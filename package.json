@@ -1,0 +1,16 @@
+{
+  "name": "code-challenges",
+  "version": "1.0.0",
+  "description": "Template file 000-challenge-name-kataId aaa-xxx-xxx",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch *.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
