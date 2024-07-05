@@ -10,9 +10,17 @@
  */
 
 function sumMix(x){
-  return x.reduce((acc, currValue) => acc + Number(currValue), 0)
+  // return x.reduce((acc, currValue) => acc + Number(currValue), 0)
+  return x.reduce((acc, currValue) => acc + parseInt(currValue), 0)
 }
 
 console.log(sumMix([9, 3, '7', '3']));
 
 module.exports = {sumMix};
+
+// if () {
+//   num * num
+//   num ** 2 // num^2
+//   2 ** 2 // 2^2
+//   2 ** 3 // 2^3
+// }
