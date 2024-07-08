@@ -20,6 +20,14 @@
 function highAndLow(numbers){
   // ...
   let numberArray = numbers.split(' ').map(Number);
+  numbers.split(' ').map(parseInt())
+  (var) => {}
+  .map((var) => {logic})
+  .map(var => logic)
+  .map(number => parseInt(number))
+  parseInt('24px')
+  // .forEach((var) => {logic})
+  // .filter((var) => {logic})
 
   let highest = numberArray[0];
   let lowest = numberArray[0];
@@ -43,3 +51,16 @@ console.log(highAndLow("1 2 3 4 5"))
 console.log(highAndLow("1 2 -3 4 5"))
 
 module.exports = {highAndLow};
+
+const colors = ['red', 'white', 'black', 'green', 'yellow']
+
+colors.filter(color => )
+colors.forEach(color => color.toUpperCase())
+
+.forEach()
+.map()
+.filter()
+.sort()
+
+functions
+methods

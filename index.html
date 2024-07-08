@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>How to deal with arrays</h1>
+  <ul id='list'>
+
+  </ul>
+  <script>
+    const colors = ['red', 'white', 'black', 'green', 'yellow']
+
+    // .forEach
+    // const colorsUpcase = [];
+    // colors.forEach(color => colorsUpcase.push(color.toUpperCase()));
+
+    // .map
+    const colorsUpcase = colors.map(color => color.toUpperCase());
+
+    const listElement = document.getElementById('list')
+
+    // listElement.insertAdjacentElement('beforeend', colorsUpcase)
+    colorsUpcase.map((color) => {
+      const listItem = document.createElement('li')
+      listItem.innerHTML = color
+      listElement.insertAdjacentElement('beforeend', listItem)
+
+      // listElement.insertAdjacentHTML('beforeend', `<li>${color}</li>`)
+      /*
+      How to manipulate arrays
+      1. change each item - map / forEach
+      2. select some of the items - .filter
+      3. reduce the array to a single value - .reduce
+      */
+    })
+
+    Array.from(listElement.children).forEach((el) => {
+      // console.log(el);
+      el.style.color = 'red';
+    })
+
+    // console.log({colors})
+    // console.log({colorsUpcase})
+
+    let h2 = document.createElement('h2');
+    document.querySelector('body').insertAdjacentElement('beforeend', h2)
+
+    const listItems = Array.from(listElement.children)
+    listElement.addEventListener('wheel', (event) => {
+      h2.innerHTML = '';
+      if (event.deltaY > 0) {
+        listElement.appendChild(listElement.firstElementChild)
+        // remove items
+        // const colorShifted = listItems.shift();
+        // console.log(listItems)
+        // listElement.firstElementChild.remove()
+        // console.log(colorShifted)
+
+        // // add items
+        // listItems.push(colorShifted)
+        // listElement.appendChild(colorShifted)
+
+        h2.innerHTML = event.deltaY
+      } else {
+        listElement.insertBefore(listElement.lastElementChild, listElement.firstElementChild)
+        h2.innerHTML = event.deltaY
+      }
+    })
+   // listElement[0].sort()
+        // Array.from(listElement.children).sort
+        // Array.from(listElement.children).filter
+        // Array.from(listElement.children).map
+        /*
+        1. take first element of the array
+        2. remove the first element from the array
+        3. add the removed element to the end of the array
+        */
+
+        /*
+        STP TRAVEL AGENCY FOR TOURISTS
+
+        FUNCTIONALITY
+        1. DIFFERENT LOCATIONS - DESCRIPTIONS
+        LIST OF PLACES IN SAO TOME:
+        - PICO CAO GRANDE
+        - PICO CAO PEQUENO
+        - ILHEUS
+        - MUSEU NACIONAL
+        - MUSEU DO CAFE
+        - CASCATA SAO NICOLAU
+        - HOTEL PESTANA
+        2. PRICE FOR GUIDES
+        3. TIMES
+        4. DURATION OF GUIDES
+        5. CONTACT FORM
+        6. ABOUT US
+        */
+  </script>
+
+</body>
+</html>
