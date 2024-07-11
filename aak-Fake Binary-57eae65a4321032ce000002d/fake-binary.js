@@ -10,10 +10,12 @@
 
 // assert.strictEqual(fakeBin('45385593107843568'), '01011110001100111');
 
+// ON doit recuperer string pourquoi faire parseInt dans digit
+
 function fakeBin(x){
   return x
     .split('')
-    .map(digit => digit < '5' ? '0' : '1')
+    .map(digit => parseInt(digit) < 5 ? 0 : 1)
     .join('');
 }
 
