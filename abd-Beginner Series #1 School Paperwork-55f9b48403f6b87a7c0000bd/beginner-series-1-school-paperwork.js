@@ -12,7 +12,7 @@
  * calculate the number of pages required for thr given classmates
  * @param {number} n number of classmates
  * @param {number} m number of pages per classmates
- * @returns {number} return the total number of pages required
+ * @returns {number} return the total number of pages required, or 0 if n and m is less than 0
  */
 
 function paperwork(n, m) {
