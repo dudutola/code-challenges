@@ -49,7 +49,7 @@ function findEvenIndex(arr)
       return index;
     }
   }
-  // missing the case when its  different so -1
+  // missing the case when its different so -1
   return -1;
 }
 
