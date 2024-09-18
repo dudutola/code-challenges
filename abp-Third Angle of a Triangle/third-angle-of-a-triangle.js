@@ -20,3 +20,6 @@ console.log(otherAngle(10, 10))
 
 
 module.exports = {otherAngle};
+
+
+// https://www.codewars.com/kata/5a023c426975981341000014/solutions/javascript
