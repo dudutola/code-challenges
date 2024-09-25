@@ -19,20 +19,51 @@
  * @returns {string} a string of numbers representing the position in the alphabet
  */
 
-function alphabetPosition(text) {
+// function alphabetPosition(text) {
 
+//   const alphabet = 'abcdefghijklmnopqrstuvwxyz';
+
+//   return text
+//     .toLowerCase()
+//     .split('')
+//     .filter(letter => alphabet.includes(letter))
+//     .map(letter => alphabet.indexOf(letter) + 1)
+//     .join(' ')
+//   ;
+// }
+
+// function alphabetPosition(text) {
+//   const alphabet = 'abcdefghijklmnopqrstuvwxyz';
+
+//   const textLowerCase = text.toLowerCase();
+//   const textSplited = textLowerCase.split('');
+//   const textFiltered = textSplited.filter(letter => {
+//     const result = alphabet.includes(letter)
+//     return result
+//   });
+//   const textMapped = textFiltered.map(letter => alphabet.indexOf(letter) + 1)
+//   const textJoinned = textMapped.join(' ');
+//   return textJoinned;
+
+// }
+
+function alphabetPosition(text) {
   const alphabet = 'abcdefghijklmnopqrstuvwxyz';
 
-  return text
-    .toLowerCase()
-    .split('')
-    .filter(letter => alphabet.includes(letter))
-    .map(letter => alphabet.indexOf(letter) + 1)
-    .join(' ')
-  ;
+  text = text.toLowerCase();
+  text = text.split('');
+  text = text.filter(letter => {
+    const result = alphabet.includes(letter)
+    return result
+  });
+  text = text.map(letter => alphabet.indexOf(letter) + 1)
+  text = text.join(' ');
+  return text;
+
 }
 
-console.log(alphabetPosition("The narwhal bacons at midnight."))
+console.log(alphabetPosition('aleLUIa *234'))
+// console.log(alphabetPosition("The narwhal bacons at midnight."))
 
 module.exports = {alphabetPosition};
 
