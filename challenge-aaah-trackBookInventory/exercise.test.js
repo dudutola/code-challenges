@@ -7,7 +7,7 @@ it("should return the books in stock", () => {
     {
       title: "Harry Potter and the Philosopher's Stone",
       bookId: "123456",
-      amount: 100,
+      amount: 9,
     },
     {
       title: "A Song of Ice and Fire - A Game of Thrones",
@@ -17,7 +17,7 @@ it("should return the books in stock", () => {
     {
       title: "A Song of Ice and Fire - A Clash of Kings",
       bookId: "123459",
-      amount: 100,
+      amount: 30,
     },
     {
       title: "A Song of Ice and Fire - A Storm of Swords",
@@ -29,6 +29,6 @@ it("should return the books in stock", () => {
       bookId: "123461",
       amount: 10,
     },
-    { title: "A Silent Voice", bookId: "123461", amount: 180 },
+    { title: "A Silent Voice", bookId: "123461", amount: 8 },
   ]);
 });

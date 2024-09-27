@@ -58,7 +58,22 @@ function booksInStok(bookData) {
     .catch(error => console.error('Error loading inventory:', error));
   } else {
     const booksInStock = bookData.filter(book => book.amount > 0);
+    return booksInStock;
   }
 }
 
-module.exports = { booksInStok };
+fetch('data.json')
+  .then(response => response.json())
+  .then(dataBooks => {
+    const sectionElement1 = document.querySelector('section')
+
+    booksInStok(dataBooks.data).forEach(book => {
+
+      const pElement = document.createElement('p')
+      pElement.innerText = book.title;
+
+      sectionElement1.appendChild(pElement)
+    })
+  })
+
+// module.exports = { booksInStok };
